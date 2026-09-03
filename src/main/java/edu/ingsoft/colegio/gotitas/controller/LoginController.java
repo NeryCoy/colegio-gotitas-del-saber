@@ -45,19 +45,17 @@ public class LoginController implements Initializable {
             LoginResponse responseService = authService.login(new LoginRequest(txtFieldEmail.getText(), txtFieldPass.getText()));
             LoginResponse userLogged = new LoginResponse(responseService.getNombre(), responseService.getApellido());
             sceneManager.showInfoAlert("Bienvendo a Gotitas del Saber", "Inicio exitoso", "Bienvenido: " + userLogged.getNombre(), Alert.AlertType.INFORMATION);
+            sceneManager.showDashBoardView();
             }catch(RuntimeException e){
                 sceneManager.showInfoAlert("Datos incorrectos", "Revisa tu informacion", "Intenta de nuevo", Alert.AlertType.INFORMATION);
             }
+            
         }
-        
         //llamar al nuevo metodo
-        
     }
 }
 
 //metodo de la nueva escena
-
-
 
 /*LoginResponse responseService = authService.login(new LoginRequest(txtFieldEmail.getText(), txtFieldPass.getText()));
             //se guarda en variable si lo usaremos mas adelante,  

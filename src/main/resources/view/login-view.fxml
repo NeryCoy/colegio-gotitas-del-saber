@@ -19,7 +19,7 @@
 <AnchorPane id="AnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="640.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.edu.ingsoft.colegio.gotitas.controller.LoginController">
 
     <stylesheets>
-        <URL value="@/main/resources/css/login-view.css" />
+        <URL value="@/main/resources/css/styles.css" />
     </stylesheets>
 
    <children>
